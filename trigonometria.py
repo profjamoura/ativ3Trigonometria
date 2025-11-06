@@ -1,3 +1,5 @@
+#comentário inserido no vs code
+
 import math
 
 # Define um ângulo em graus
